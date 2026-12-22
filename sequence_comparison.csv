@@ -1,0 +1,5 @@
+file,id,length,gc
+seq1.fasta,seq1,36,0.444
+seq2.fasta,seq2,23,0.087
+seq3.fasta,seq3,21,0.952
+seq4.fasta,seq4,27,0.481
